@@ -1,5 +1,7 @@
 //your JS code here. If required.
-myFunc(){
-	let counter = document.getElementById(counter);
-	counter.innertext = Number(counter.innertext)+1;
+function myFunc(){
+	let counter = document.getElementById("counter");
+	alert(counter.innerHTML);
+	counter.innerHTML = Number(counter.innerHTML)+1;
+	
 }
